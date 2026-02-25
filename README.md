@@ -22,6 +22,12 @@ An AI-powered chat service that answers inventory and business questions. For ea
 
 ---
 
+## Architecture
+
+![Architecture Diagram](diagrams/architecture.png)
+
+---
+
 ## Prerequisites
 
 - **Python 3.10+**
